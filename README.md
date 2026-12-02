@@ -1,12 +1,7 @@
 # SonixLink: successor to the original project
 
-![Status: successor of original SonixLink](https://img.shields.io/badge/status-successor%20of%20original%20SonixLink-blue) ![Version: 1.2 (recovered)](https://img.shields.io/badge/version-1.2%20%28recovered%29-green)
-
-> This repository continues the original SonixLink project. Mattia Doronzo ("M4ttiA", GitHub `Jepl4r`) built SonixLink and the SonixOS / Sonix Player project (https://sonix-os.com). The original repository, https://github.com/Jepl4r/sonixlink-app, is gone. This repo carries the project forward from the last v1.2 APK and from community mirrors of the original source.
->
-> The original author has not endorsed this repo. We found no open-source license for the Android app, so the original author keeps rights to the original code, artwork and documentation. If the original project or its license reappears, update the attribution and license here.
->
-> Status: original Kotlin source recovered from mirrors and rebuilt into a debug APK.
+> [!Note]
+> Huge thanks for Jepl4r/M4ttia for being the one to start this project!
 
 **At a glance:** a community preservation effort for an abandoned Android remote-control app. The original Kotlin source, protocol docs and a working rebuild live here.
 
