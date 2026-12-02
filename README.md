@@ -3,8 +3,6 @@
 > [!Note]
 > Huge thanks for Jepl4r/M4ttia for being the one to start this project!
 
-**At a glance:** a community preservation effort for an abandoned Android remote-control app. The original Kotlin source, protocol docs and a working rebuild live here.
-
 ## Download
 
 Grab the rebuilt [v1.2-recovered APK](https://github.com/CookieCaptainD/sonixlink/releases/tag/v1.2-recovered) from the releases page, or build `app-debug.apk` from this repo with `./gradlew assembleDebug`.
